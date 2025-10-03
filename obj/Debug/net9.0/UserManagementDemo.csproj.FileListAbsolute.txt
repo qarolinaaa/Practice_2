@@ -1,0 +1,14 @@
+C:\Users\Karolina\user-management\UserManagementDemo\bin\Debug\net9.0\UserManagementDemo.exe
+C:\Users\Karolina\user-management\UserManagementDemo\bin\Debug\net9.0\UserManagementDemo.deps.json
+C:\Users\Karolina\user-management\UserManagementDemo\bin\Debug\net9.0\UserManagementDemo.runtimeconfig.json
+C:\Users\Karolina\user-management\UserManagementDemo\bin\Debug\net9.0\UserManagementDemo.dll
+C:\Users\Karolina\user-management\UserManagementDemo\bin\Debug\net9.0\UserManagementDemo.pdb
+C:\Users\Karolina\user-management\UserManagementDemo\obj\Debug\net9.0\UserManagementDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karolina\user-management\UserManagementDemo\obj\Debug\net9.0\UserManagementDemo.AssemblyInfoInputs.cache
+C:\Users\Karolina\user-management\UserManagementDemo\obj\Debug\net9.0\UserManagementDemo.AssemblyInfo.cs
+C:\Users\Karolina\user-management\UserManagementDemo\obj\Debug\net9.0\UserManagementDemo.csproj.CoreCompileInputs.cache
+C:\Users\Karolina\user-management\UserManagementDemo\obj\Debug\net9.0\UserManagementDemo.dll
+C:\Users\Karolina\user-management\UserManagementDemo\obj\Debug\net9.0\refint\UserManagementDemo.dll
+C:\Users\Karolina\user-management\UserManagementDemo\obj\Debug\net9.0\UserManagementDemo.pdb
+C:\Users\Karolina\user-management\UserManagementDemo\obj\Debug\net9.0\UserManagementDemo.genruntimeconfig.cache
+C:\Users\Karolina\user-management\UserManagementDemo\obj\Debug\net9.0\ref\UserManagementDemo.dll
